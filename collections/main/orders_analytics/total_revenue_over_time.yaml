@@ -1,0 +1,44 @@
+name: Total Revenue Over Time
+description: Total revenue trend over time (monthly)
+entity_id: BAxIvxOsH66-MkH_2ZfHf
+created_at: '2026-06-11T21:52:53.947801Z'
+creator_id: api-key-user-d0848ce1-119f-4426-afd6-99132385748a@api-key.invalid
+display: line
+collection_id: gvQWmqcY1OeUQ3dN73c5X
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - aggregation:
+    - - sum
+      - display-name: Total Revenue
+        name: total_revenue
+      - - field
+        - {}
+        - - neondb
+          - public
+          - orders
+          - total_cents
+    breakout:
+    - - field
+      - temporal-unit: month
+      - - neondb
+        - public
+        - orders
+        - placed_at
+    source-table:
+    - neondb
+    - public
+    - orders
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  column_settings: null
+card_schema: 23
+serdes/meta:
+- id: BAxIvxOsH66-MkH_2ZfHf
+  label: total_revenue_over_time
+  model: Card
+metabase_version: vUNKNOWN (daef670)
+type: question
