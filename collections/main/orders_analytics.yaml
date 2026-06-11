@@ -1,0 +1,10 @@
+name: Orders Analytics
+description: Orders dashboard and related questions
+entity_id: gvQWmqcY1OeUQ3dN73c5X
+slug: orders_analytics
+created_at: '2026-06-11T22:08:03.325395Z'
+serdes/meta:
+- id: gvQWmqcY1OeUQ3dN73c5X
+  label: orders_analytics
+  model: Collection
+is_remote_synced: true

@@ -1,0 +1,38 @@
+name: Order Count by Status
+description: Number of orders grouped by status
+entity_id: N_0Gs6lKTNa-DwrBhebzA
+created_at: '2026-06-11T21:52:43.878375Z'
+creator_id: api-key-user-d0848ce1-119f-4426-afd6-99132385748a@api-key.invalid
+display: table
+collection_id: gvQWmqcY1OeUQ3dN73c5X
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - aggregation:
+    - - count
+      - display-name: Count
+        name: count
+    breakout:
+    - - field
+      - {}
+      - - neondb
+        - public
+        - orders
+        - status
+    source-table:
+    - neondb
+    - public
+    - orders
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  column_settings: null
+card_schema: 23
+serdes/meta:
+- id: N_0Gs6lKTNa-DwrBhebzA
+  label: order_count_by_status
+  model: Card
+metabase_version: vUNKNOWN (daef670)
+type: question
