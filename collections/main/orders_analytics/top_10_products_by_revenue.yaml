@@ -1,0 +1,62 @@
+name: Top 10 Products by Revenue
+entity_id: J-VktStPkAeKKEeSegRpG
+created_at: '2026-06-12T21:18:12.645346Z'
+creator_id: api-key-user-7d03f60f-b4e4-42e2-827d-8aad5110d324@api-key.invalid
+display: row
+collection_id: IqXGhrOD0hl1Qe2DzPDrW
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - aggregation:
+    - - sum
+      - name: revenue
+      - - field
+        - {}
+        - - neondb
+          - public
+          - order_items
+          - unit_price_cents
+    breakout:
+    - - field
+      - source-field:
+        - neondb
+        - public
+        - order_items
+        - product_id
+      - - neondb
+        - public
+        - products
+        - name
+    limit: 10
+    order-by:
+    - - desc
+      - {}
+      - - field
+        - base-type: type/Integer
+        - revenue
+    source-table:
+    - neondb
+    - public
+    - order_items
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  column_settings:
+    '["name","revenue"]':
+      currency: USD
+      decimals: 0
+      number_style: currency
+      scale: 0.01
+  graph.dimensions:
+  - name
+  graph.metrics:
+  - revenue
+card_schema: 23
+serdes/meta:
+- id: J-VktStPkAeKKEeSegRpG
+  label: top_10_products_by_revenue
+  model: Card
+metabase_version: vUNKNOWN (938ce52)
+type: question

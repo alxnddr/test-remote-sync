@@ -1,0 +1,42 @@
+name: Total Revenue
+entity_id: aneYgybwYmFiYQIFswmuP
+created_at: '2026-06-12T21:17:49.116257Z'
+creator_id: api-key-user-7d03f60f-b4e4-42e2-827d-8aad5110d324@api-key.invalid
+display: scalar
+collection_id: IqXGhrOD0hl1Qe2DzPDrW
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - aggregation:
+    - - sum
+      - name: total_revenue
+      - - field
+        - {}
+        - - neondb
+          - public
+          - orders
+          - total_cents
+    source-table:
+    - neondb
+    - public
+    - orders
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  column_settings:
+    '["name","total_revenue"]':
+      currency: USD
+      currency_in_header: true
+      decimals: 2
+      number_style: currency
+      scale: 0.01
+  scalar.field: total_revenue
+card_schema: 23
+serdes/meta:
+- id: aneYgybwYmFiYQIFswmuP
+  label: total_revenue
+  model: Card
+metabase_version: vUNKNOWN (938ce52)
+type: question

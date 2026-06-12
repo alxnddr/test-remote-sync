@@ -1,0 +1,30 @@
+name: Total Orders
+entity_id: iPsEwRiNfpCCd_wxYLi-s
+created_at: '2026-06-12T21:17:50.59329Z'
+creator_id: api-key-user-7d03f60f-b4e4-42e2-827d-8aad5110d324@api-key.invalid
+display: scalar
+collection_id: IqXGhrOD0hl1Qe2DzPDrW
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - aggregation:
+    - - count
+      - name: total_orders
+    source-table:
+    - neondb
+    - public
+    - orders
+    lib/type: mbql.stage/mbql
+  lib/type: mbql/query
+visualization_settings:
+  column_settings: null
+  scalar.field: total_orders
+card_schema: 23
+serdes/meta:
+- id: iPsEwRiNfpCCd_wxYLi-s
+  label: total_orders
+  model: Card
+metabase_version: vUNKNOWN (938ce52)
+type: question

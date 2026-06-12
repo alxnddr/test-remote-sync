@@ -1,0 +1,116 @@
+name: Orders Dashboard
+description: 'Key metrics and trends for orders: revenue, volume, status breakdown, top products, and average order value.'
+entity_id: Jo_DsjjcuEmxCD47ZIDOU
+created_at: '2026-06-12T21:18:24.658623Z'
+creator_id: api-key-user-7d03f60f-b4e4-42e2-827d-8aad5110d324@api-key.invalid
+collection_id: IqXGhrOD0hl1Qe2DzPDrW
+parameters: []
+serdes/meta:
+- id: Jo_DsjjcuEmxCD47ZIDOU
+  label: orders_dashboard
+  model: Dashboard
+dashcards:
+- entity_id: Ag6lPvLaR5Hr_7GHqfClW
+  card_id: aneYgybwYmFiYQIFswmuP
+  created_at: '2026-06-12T21:18:41.048257Z'
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: Jo_DsjjcuEmxCD47ZIDOU
+    model: Dashboard
+  - id: Ag6lPvLaR5Hr_7GHqfClW
+    model: DashboardCard
+- entity_id: kUgyDcHfETSWI1iSAGWmB
+  card_id: iPsEwRiNfpCCd_wxYLi-s
+  created_at: '2026-06-12T21:18:41.048257Z'
+  row: 0
+  col: 6
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: Jo_DsjjcuEmxCD47ZIDOU
+    model: Dashboard
+  - id: kUgyDcHfETSWI1iSAGWmB
+    model: DashboardCard
+- entity_id: CLrAPmPUmc8s0ePPIn2qH
+  card_id: xaSFsgTHz_DTV580gRjZ9
+  created_at: '2026-06-12T21:18:41.048257Z'
+  row: 3
+  col: 0
+  size_x: 9
+  size_y: 9
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: Jo_DsjjcuEmxCD47ZIDOU
+    model: Dashboard
+  - id: CLrAPmPUmc8s0ePPIn2qH
+    model: DashboardCard
+- entity_id: y5EiGJs6Ic1uWndiIZJ2o
+  card_id: 5L0GgLE8aNfXjwRxNBhZe
+  created_at: '2026-06-12T21:18:41.048257Z'
+  row: 3
+  col: 9
+  size_x: 15
+  size_y: 9
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: Jo_DsjjcuEmxCD47ZIDOU
+    model: Dashboard
+  - id: y5EiGJs6Ic1uWndiIZJ2o
+    model: DashboardCard
+- entity_id: l-_IIGBFDDisNQPcrPFkd
+  card_id: J-VktStPkAeKKEeSegRpG
+  created_at: '2026-06-12T21:18:41.048257Z'
+  row: 12
+  col: 0
+  size_x: 12
+  size_y: 10
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: Jo_DsjjcuEmxCD47ZIDOU
+    model: Dashboard
+  - id: l-_IIGBFDDisNQPcrPFkd
+    model: DashboardCard
+- entity_id: 6h6H2hMZ3QxyXbZTtgrZw
+  card_id: qbtAQX0TXCJTVQ9z3o0FD
+  created_at: '2026-06-12T21:18:41.048257Z'
+  row: 12
+  col: 12
+  size_x: 12
+  size_y: 10
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: Jo_DsjjcuEmxCD47ZIDOU
+    model: Dashboard
+  - id: 6h6H2hMZ3QxyXbZTtgrZw
+    model: DashboardCard
+tabs: []
+width: fixed
