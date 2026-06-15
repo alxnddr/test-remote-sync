@@ -1,0 +1,48 @@
+name: Orders by Status
+entity_id: nPYBRiJKGpu01UZOGZr56
+created_at: '2026-06-15T01:51:14.36136Z'
+creator_id: api-key-user-f489e5e3-c8f4-4d2d-a13f-810a89460dc0@api-key.invalid
+display: bar
+collection_id: VPGczr3hiP1Abp_D8gs4a
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - native: SELECT status, COUNT(*) AS order_count FROM orders GROUP BY status ORDER BY order_count DESC
+    lib/type: mbql.stage/native
+  lib/type: mbql/query
+result_metadata:
+- base_type: type/Text
+  database_type: text
+  display_name: status
+  effective_type: type/Text
+  field_ref:
+  - field
+  - status
+  - base-type: type/Text
+  name: status
+  semantic_type: type/Category
+- base_type: type/BigInteger
+  database_type: int8
+  display_name: order_count
+  effective_type: type/BigInteger
+  field_ref:
+  - field
+  - order_count
+  - base-type: type/BigInteger
+  name: order_count
+  semantic_type: type/Quantity
+visualization_settings:
+  column_settings: null
+  graph.dimensions:
+  - status
+  graph.metrics:
+  - order_count
+card_schema: 23
+serdes/meta:
+- id: nPYBRiJKGpu01UZOGZr56
+  label: orders_by_status
+  model: Card
+metabase_version: vUNKNOWN (91628d3)
+type: question
