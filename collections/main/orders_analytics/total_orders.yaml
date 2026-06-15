@@ -1,0 +1,35 @@
+name: Total Orders
+entity_id: wor9s5xDZ0VajGufaB15N
+created_at: '2026-06-15T01:51:06.291839Z'
+creator_id: api-key-user-f489e5e3-c8f4-4d2d-a13f-810a89460dc0@api-key.invalid
+display: scalar
+collection_id: VPGczr3hiP1Abp_D8gs4a
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - native: SELECT COUNT(*) AS total_orders FROM orders
+    lib/type: mbql.stage/native
+  lib/type: mbql/query
+result_metadata:
+- base_type: type/BigInteger
+  database_type: int8
+  display_name: total_orders
+  effective_type: type/BigInteger
+  field_ref:
+  - field
+  - total_orders
+  - base-type: type/BigInteger
+  name: total_orders
+  semantic_type: null
+visualization_settings:
+  column_settings: null
+  scalar.field: total_orders
+card_schema: 23
+serdes/meta:
+- id: wor9s5xDZ0VajGufaB15N
+  label: total_orders
+  model: Card
+metabase_version: vUNKNOWN (91628d3)
+type: question

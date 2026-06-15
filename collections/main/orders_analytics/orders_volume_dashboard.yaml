@@ -1,0 +1,82 @@
+name: Orders Volume Dashboard
+description: Tracks orders volume, trends, status breakdown, and revenue over time
+entity_id: 4wnkqOCqTwYmPeq-nc3Ja
+created_at: '2026-06-15T01:51:23.537792Z'
+creator_id: api-key-user-f489e5e3-c8f4-4d2d-a13f-810a89460dc0@api-key.invalid
+collection_id: VPGczr3hiP1Abp_D8gs4a
+parameters: []
+serdes/meta:
+- id: 4wnkqOCqTwYmPeq-nc3Ja
+  label: orders_volume_dashboard
+  model: Dashboard
+dashcards:
+- entity_id: 0dvf8YGuQ3Daty7sgiR5k
+  card_id: wor9s5xDZ0VajGufaB15N
+  created_at: '2026-06-15T01:51:35.674388Z'
+  row: 0
+  col: 0
+  size_x: 6
+  size_y: 3
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: 4wnkqOCqTwYmPeq-nc3Ja
+    model: Dashboard
+  - id: 0dvf8YGuQ3Daty7sgiR5k
+    model: DashboardCard
+- entity_id: 6cPCyOIrvs0JQfGddg29F
+  card_id: IbgzYhNYPNQPDPoQLA56x
+  created_at: '2026-06-15T01:51:35.674388Z'
+  row: 3
+  col: 0
+  size_x: 18
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: 4wnkqOCqTwYmPeq-nc3Ja
+    model: Dashboard
+  - id: 6cPCyOIrvs0JQfGddg29F
+    model: DashboardCard
+- entity_id: Aj-pIlbE4vU5r_g41is2X
+  card_id: nPYBRiJKGpu01UZOGZr56
+  created_at: '2026-06-15T01:51:35.674388Z'
+  row: 9
+  col: 0
+  size_x: 9
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: 4wnkqOCqTwYmPeq-nc3Ja
+    model: Dashboard
+  - id: Aj-pIlbE4vU5r_g41is2X
+    model: DashboardCard
+- entity_id: 6L1kHlOdadRvq6i3Sg0mQ
+  card_id: 2Wb7NtosPQxnepRSS3WGP
+  created_at: '2026-06-15T01:51:35.674388Z'
+  row: 9
+  col: 9
+  size_x: 9
+  size_y: 6
+  inline_parameters: []
+  parameter_mappings: []
+  series: []
+  visualization_settings:
+    column_settings: null
+  serdes/meta:
+  - id: 4wnkqOCqTwYmPeq-nc3Ja
+    model: Dashboard
+  - id: 6L1kHlOdadRvq6i3Sg0mQ
+    model: DashboardCard
+tabs: []
+width: fixed

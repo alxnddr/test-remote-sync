@@ -1,0 +1,48 @@
+name: Orders Volume by Month
+entity_id: IbgzYhNYPNQPDPoQLA56x
+created_at: '2026-06-15T01:51:12.815732Z'
+creator_id: api-key-user-f489e5e3-c8f4-4d2d-a13f-810a89460dc0@api-key.invalid
+display: line
+collection_id: VPGczr3hiP1Abp_D8gs4a
+parameters: []
+parameter_mappings: []
+dataset_query:
+  database: neondb
+  stages:
+  - native: SELECT DATE_TRUNC('month', placed_at) AS month, COUNT(*) AS order_count FROM orders GROUP BY 1 ORDER BY 1
+    lib/type: mbql.stage/native
+  lib/type: mbql/query
+result_metadata:
+- base_type: type/DateTimeWithLocalTZ
+  database_type: timestamptz
+  display_name: month
+  effective_type: type/DateTimeWithLocalTZ
+  field_ref:
+  - field
+  - month
+  - base-type: type/DateTimeWithLocalTZ
+  name: month
+  semantic_type: null
+- base_type: type/BigInteger
+  database_type: int8
+  display_name: order_count
+  effective_type: type/BigInteger
+  field_ref:
+  - field
+  - order_count
+  - base-type: type/BigInteger
+  name: order_count
+  semantic_type: type/Quantity
+visualization_settings:
+  column_settings: null
+  graph.dimensions:
+  - month
+  graph.metrics:
+  - order_count
+card_schema: 23
+serdes/meta:
+- id: IbgzYhNYPNQPDPoQLA56x
+  label: orders_volume_by_month
+  model: Card
+metabase_version: vUNKNOWN (91628d3)
+type: question
